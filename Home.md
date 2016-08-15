@@ -13,8 +13,8 @@ http://www.intel.com/content/dam/www/public/us/en/documents/technical-specificat
 Intel® Firmware Support Package (FSP) External Architecture Specification initialization for boot loader v.1.0  
 http://www.intel.com/content/dam/www/public/us/en/documents/technical-specifications/fsp-architecture-spec.pdf
 
-Boot Setting File (BSF) Specification  
-v1.0 March 2016 https://firmware.intel.com/sites/default/files/BSF_1_0.pdf
+Boot Setting File (BSF) Specification v1.0  
+https://firmware.intel.com/sites/default/files/BSF_1_0.pdf
 
 ## Links to other repositories
 
