@@ -15,3 +15,15 @@ http://www.intel.com/content/dam/www/public/us/en/documents/technical-specificat
 
 Boot Setting File (BSF) Specification v1.0 March 2016 https://firmware.intel.com/sites/default/files/BSF_1_0.pdf
 
+## Links to other repositories
+
+### Open Source Core packages used to build Intel(R) FSP
+https://github.com/tianocore/edk2
+
+### EDK2 Projects
+https://github.com/tianocore/edk2-platforms
+
+### coreboot
+http://review.coreboot.org/coreboot.git
+
+
