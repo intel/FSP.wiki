@@ -4,7 +4,10 @@
 www.intel.com/FSP
 
 ## Specifications
-Intel FSP External Architecture Specification v2.0  
+Intel® FSP External Architecture Specification v2.1
+https://cdrdv2.intel.com/v1/dl/getContent/611786
+
+Intel® FSP External Architecture Specification v2.0  
 http://www.intel.com/content/dam/www/public/us/en/documents/technical-specifications/fsp-architecture-spec-v2.pdf
 
 Intel® Firmware Support Package (FSP) External Architecture Specification initialization for boot loader v.1.1a  
