@@ -32,5 +32,7 @@ http://review.coreboot.org/coreboot.git
 
 ### Slim Bootloader
 https://www.intel.com/sbl
+
 https://slimbootloader.github.io/
+
 https://github.com/slimbootloader/slimbootloader
