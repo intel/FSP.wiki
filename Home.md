@@ -4,6 +4,15 @@
 www.intel.com/FSP
 
 ## Specifications
+Intel® FSP External Architecture Specification v2.3
+https://cdrdv2.intel.com/v1/dl/getContent/644852
+
+Intel® FSP 2.x Measurement and Attestation Specification v1.0
+https://cdrdv2.intel.com/v1/dl/getContent/644001
+
+Intel® FSP External Architecture Specification v2.2
+https://cdrdv2.intel.com/v1/dl/getContent/627153
+
 Intel® FSP External Architecture Specification v2.1
 https://cdrdv2.intel.com/v1/dl/getContent/611786
 
