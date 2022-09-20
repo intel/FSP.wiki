@@ -4,6 +4,9 @@
 www.intel.com/FSP
 
 ## Specifications
+Intel® FSP External Architecture Specification v2.4
+https://cdrdv2.intel.com/v1/dl/getContent/736809
+
 Intel® FSP External Architecture Specification v2.3
 https://cdrdv2.intel.com/v1/dl/getContent/644852
 
