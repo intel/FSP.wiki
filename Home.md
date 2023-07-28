@@ -3,8 +3,8 @@
 Intel® Firmware Support Package (Intel® FSP) is an easy-to-integrate and scalable firmware solution for developers. Intel® FSP provides key programming information for initializing Intel® silicon. It is easy to adopt, scalable to design, royalty free, reduces time-to-market, and is economical to build. Components include:
 
 - CPU, memory controller, and Intel® chipset initialization functions as a binary package:
-    - Provides silicon initialization ingredients
-    - Preserves existing features and frameworks
+    - Provides silicon initialization ingredients.
+    - Preserves existing features and frameworks.
     - Fits into existing boot loaders.
 - Integration guide:
     - Describes the APIs available to communicate with Intel FSP and to integrate it with a boot-loader solution.
