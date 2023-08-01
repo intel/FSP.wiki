@@ -23,7 +23,7 @@ www.intel.com/FSP
 
 [Intel® FSP External Architecture Specification v2.1](https://www.intel.com/content/www/us/en/content-details/611786/content-details.html)
 
-[Intel® FSP External Architecture Specification v2.0](https://www.intel.com/content/www/us/en/content-details/334423/content-details.html)
+[Intel® FSP External Architecture Specification v2.0](https://www.intel.com/content/www/us/en/content-details/334423/intel-firmware-support-package-external-architecture-specification-v2-0-revision-1-0.html)
 
 [Intel® FSP External Architecture Specification v.1.1a](https://www.intel.com/content/www/us/en/content-details/777302/content-details.html)
 
