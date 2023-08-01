@@ -19,20 +19,17 @@ www.intel.com/FSP
 
 [Intel® FSP 2.x Measurement and Attestation Specification v1.0](https://www.intel.com/content/www/us/en/content-details/644001/content-details.html)
 
-Intel® FSP External Architecture Specification v2.2
-https://cdrdv2.intel.com/v1/dl/getContent/627153
+[Intel® FSP External Architecture Specification v2.2](https://www.intel.com/content/www/us/en/content-details/627153/content-details.html)
 
 [Intel® FSP External Architecture Specification v2.1](https://www.intel.com/content/www/us/en/content-details/611786/content-details.html)
 
-Intel® FSP External Architecture Specification v2.0  
-http://www.intel.com/content/dam/www/public/us/en/documents/technical-specifications/fsp-architecture-spec-v2.pdf
+[Intel® FSP External Architecture Specification v2.0](https://www.intel.com/content/www/us/en/content-details/334423/content-details.html)
 
 [Intel® FSP External Architecture Specification v.1.1a](https://www.intel.com/content/www/us/en/content-details/777302/content-details.html)
 
 [Intel® FSP External Architecture Specification v.1.1](https://www.intel.com/content/www/us/en/content-details/777299/content-details.html)
 
-Intel® FSP External Architecture Specification v.1.0
-http://www.intel.com/content/dam/www/public/us/en/documents/technical-specifications/fsp-architecture-spec.pdf
+[Intel® FSP External Architecture Specification v.1.0](https://www.intel.com/content/www/us/en/content-details/785146/content-details.html)
 
 [Boot Setting File (BSF) Specification v1.0](https://www.intel.com/content/www/us/en/content-details/671444/content-details.html)
 
