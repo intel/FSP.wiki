@@ -53,8 +53,4 @@ https://github.com/slimbootloader/slimbootloader
 ### Paper on how to use the Intel(R) FSP with EDKII
 https://www.intel.com/content/www/us/en/content-details/671038/a-tour-beyond-bios-using-the-intel-firmware-support-package-2-0-with-edk-ii.html
 
-### Books on the FSP background and use of Intel(R) FSP
-https://link.springer.com/book/10.1007/978-1-4842-0070-4
-https://link.springer.com/book/10.1007/978-1-4842-7939-7
-https://link.springer.com/book/10.1007/978-1-4842-7974-8
 
