@@ -49,5 +49,5 @@ https://slimbootloader.github.io/
 https://github.com/slimbootloader/slimbootloader
 
 ## Links to other resources
-
+https://link.springer.com/book/10.1007/978-1-4842-0070-4
 
