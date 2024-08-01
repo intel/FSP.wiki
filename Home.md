@@ -10,6 +10,8 @@ Intel® Firmware Support Package (Intel® FSP) is an easy-to-integrate and scala
     - Describes the APIs available to communicate with Intel FSP and to integrate it with a boot-loader solution.
 
 ## Specifications
+[Intel® FSP External Architecture Specification v2.5](https://www.intel.com/content/www/us/en/content-details/824483/content-details.html)
+
 [Intel® FSP External Architecture Specification v2.4](https://www.intel.com/content/www/us/en/content-details/736809/content-details.html)
 
 [Intel® FSP External Architecture Specification v2.3](https://www.intel.com/content/www/us/en/content-details/644852/content-details.html)
